@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunkaiah — Home</title>
+    <meta name="description" content="Home — Sunkaiah, Data Analyst" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SK<span class="logo-bracket"
+          >/&gt;</span
+        >
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <section id="home" class="page active">
+        <div class="particles" id="particles"></div>
+        <div class="hero-container">
+          <div class="hero-badge">
+            <span class="badge-dot"></span> Open to Opportunities
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sunkaiah</span>
+          </h1>
+          <div class="hero-typewriter">
+            <span class="typewriter-prefix">I'm a </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+          <p class="hero-desc">
+            Transforming raw data into actionable insights — end-to-end
+            pipelines, predictive models, and dashboards that drive decisions.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary"
+              ><span>View My Work</span></a
+            >
+            <a href="contact.html" class="btn btn-outline"
+              ><span>Contact Me</span></a
+            >
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-num" data-target="01">0</span
+              ><span class="stat-num">+</span
+              ><span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="05">0</span
+              ><span class="stat-num">+</span
+              ><span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="07">0</span
+              ><span class="stat-num">+</span
+              ><span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo"></div>
+        <p class="footer-text">
+          © 2026 Sunkaiah · Built with passion &amp; data
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="GitHub"></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"></a>
+          <a href="#" class="social-link" aria-label="Twitter"></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

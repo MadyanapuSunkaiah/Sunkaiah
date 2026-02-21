@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Sunkaiah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <nav class="navbar">
+      <div class="nav-logo">SK</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <section class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">
+            Let's <span class="gradient-text">Connect</span>
+          </h2>
+          <p class="section-subtitle">
+            Have a project in mind? Let's talk about it.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-icon-wrap">📧</div>
+              <div class="contact-detail">
+                <span class="contact-label">Email</span
+                ><a class="contact-val" href="mailto:sunkaiah@email.com"
+                  >msunkaiah663@gmail.com</a
+                >
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name</label
+                ><input id="fname" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="femail">Email</label
+                ><input id="femail" name="email" type="email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message</label
+              ><textarea
+                id="fmessage"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button
+              class="btn btn-primary btn-full"
+              id="submitBtn"
+              type="submit"
+            >
+              <span class="btn-text">Send Message</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✅ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo"></div>
+        <p class="footer-text">
+          © 2026 Sunkaiah · Built with passion &amp; data
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="GitHub"></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"></a>
+          <a href="#" class="social-link" aria-label="Twitter"></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

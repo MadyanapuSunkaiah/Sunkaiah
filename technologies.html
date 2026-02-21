@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Technologies — Sunkaiah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SK<span class="logo-bracket"
+          >/&gt;</span
+        >
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li>
+          <a href="technologies.html" class="nav-link active">Technologies</a>
+        </li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <section class="section-container">
+        <div class="section-header">
+          <span class="section-tag">My Toolkit</span>
+          <h2 class="section-title">
+            Technologies &amp; <span class="gradient-text">Skills</span>
+          </h2>
+          <p class="section-subtitle">Tools I use to bring data to life</p>
+        </div>
+
+        <div class="tech-categories">
+          <div class="tech-category">
+            <div class="category-header">
+              <div class="category-icon">🐍</div>
+              <h3 class="category-title">Languages</h3>
+            </div>
+            <div class="tech-grid">
+              <div class="tech-card">
+                <div class="tech-icon python-icon">Py</div>
+                <span class="tech-name">Python</span>
+                <div class="tech-bar">
+                  <div class="tech-fill" data-width="95"></div>
+                </div>
+                <span class="tech-pct">95%</span>
+              </div>
+              <div class="tech-card">
+                <div class="tech-icon sql-icon">SQL</div>
+                <span class="tech-name">SQL</span>
+                <div class="tech-bar">
+                  <div class="tech-fill" data-width="90"></div>
+                </div>
+                <span class="tech-pct">90%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <div class="category-header">
+              <div class="category-icon">📊</div>
+              <h3 class="category-title">Visualization</h3>
+            </div>
+
+            <div class="tech-grid">
+              <div class="tech-card">
+                <div class="tech-icon pbi-icon">PBI</div>
+                <span class="tech-name">Power BI</span>
+                <div class="tech-bar">
+                  <div class="tech-fill" data-width="93"></div>
+                </div>
+                <span class="tech-pct">93%</span>
+              </div>
+              <div class="tech-card">
+                <div class="tech-icon tableau-icon">ML</div>
+                <span class="tech-name">Excel</span>
+                <div class="tech-bar">
+                  <div class="tech-fill" data-width="87"></div>
+                </div>
+                <span class="tech-pct">87%</span>
+              </div>
+            </div>
+          </div>
+          <div class="tech-category">
+            <div class="category-header">
+              <div class="category-icon">🤖</div>
+              <h3 class="category-title">AI / ML</h3>
+            </div>
+
+            <div class="tech-grid">
+              <div class="tech-card">
+                <div class="tech-icon ai-icon">AI</div>
+                <span class="tech-name">AI / ML</span>
+                <div class="tech-bar">
+                  <div class="tech-fill" data-width="88"></div>
+                </div>
+                <span class="tech-pct">88%</span>
+              </div>
+              <div class="tech-card">
+                <div class="tech-icon dl-icon">DL</div>
+                <span class="tech-name">Deep Learning</span>
+                <div class="tech-bar">
+                  <div class="tech-fill" data-width="60"></div>
+                </div>
+                <span class="tech-pct">60%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo"></div>
+        <p class="footer-text">
+          © 2026 Sunkaiah · Built with passion &amp; data
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="GitHub"></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"></a>
+          <a href="#" class="social-link" aria-label="Twitter"></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
